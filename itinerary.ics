@@ -179,27 +179,44 @@ DESCRIPTION:Subway back to Brooklyn: 2/3 or R\, depending on service.
 LOCATION:Midtown Manhattan\, New York\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:sun-workout-nyc-birthday-2027@trip.example
+DTSTAMP:20270101T180000Z
+LAST-MODIFIED:20270101T180000Z
+SEQUENCE:1798826400
+DTSTART:20270110T120000Z
+DTEND:20270110T130000Z
+SUMMARY:Optional morning workout
+DESCRIPTION:Join if you’d like\; time to get ready before checkout.
+LOCATION:
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sun-checkout-nyc-birthday-2027@trip.example
-DTSTAMP:20270101T170427Z
-LAST-MODIFIED:20270101T170427Z
-SEQUENCE:1798823067
+DTSTAMP:20270101T180000Z
+LAST-MODIFIED:20270101T180000Z
+SEQUENCE:1798826400
 DTSTART:20270110T133000Z
 DTEND:20270110T141500Z
 SUMMARY:Hotel checkout & bag storage
-DESCRIPTION:Leave bags at the hotel\, then walk to Callie’s apartment.
+DESCRIPTION:Leave bags at the hotel\, then head to your chosen breakfast sp
+ ot.
 LOCATION:EVEN Hotel Brooklyn by IHG\, 46 Nevins Street\, Brooklyn\, NY 1121
  7
 END:VEVENT
 BEGIN:VEVENT
 UID:sun-pancakes-nyc-birthday-2027@trip.example
-DTSTAMP:20270101T170427Z
-LAST-MODIFIED:20270101T170427Z
-SEQUENCE:1798823067
+DTSTAMP:20270101T180000Z
+LAST-MODIFIED:20270101T180000Z
+SEQUENCE:1798826400
 DTSTART:20270110T141500Z
 DTEND:20270110T153000Z
-SUMMARY:Pancakes at Callie’s apartment
-DESCRIPTION:Breakfast together before heading to DUMBO.
-LOCATION:567 Fulton Street\, Brooklyn\, NY
+SUMMARY:Breakfast: pancakes or croissants
+DESCRIPTION:Choose pancakes at Callie’s apartment or croissants at L’Ap
+ partement 4F in Brooklyn Heights (opens at 8 AM). Meet up for DUMBO at 11 
+ AM.
+LOCATION:567 Fulton Street\, Brooklyn\, NY or L’Appartement 4F\, 115 Mont
+ ague Street\, Brooklyn\, NY 11201
 END:VEVENT
 BEGIN:VEVENT
 UID:sun-dumbo-nyc-birthday-2027@trip.example
