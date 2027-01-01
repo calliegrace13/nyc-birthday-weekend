@@ -90,15 +90,15 @@ LOCATION:Joyface\, 104 Avenue C (Loisaida Avenue)\, New York\, NY 10009
 END:VEVENT
 BEGIN:VEVENT
 UID:sat-breakfast-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
+DTSTAMP:20270101T170427Z
+LAST-MODIFIED:20270101T170427Z
+SEQUENCE:1798823067
 DTSTART:20270109T130000Z
-DTEND:20270109T143000Z
-SUMMARY:Pancakes at Callie’s apartment
-DESCRIPTION:Leave by 9:30 AM\; C from Hoyt–Schermerhorn to 81 St (45–60
-  min).
-LOCATION:567 Fulton Street\, Brooklyn\, NY
+DTEND:20270109T140000Z
+SUMMARY:Breakfast at Apollo Bagels
+DESCRIPTION:Tribeca location\; allow time for the line or order ahead. Take
+  C from Chambers St to 81 St for the museum.
+LOCATION:Apollo Bagels\, 121 Reade St\, New York\, NY 10013
 END:VEVENT
 BEGIN:VEVENT
 UID:sat-amnh-nyc-birthday-2027@trip.example
@@ -180,74 +180,61 @@ LOCATION:Midtown Manhattan\, New York\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:sun-checkout-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
+DTSTAMP:20270101T170427Z
+LAST-MODIFIED:20270101T170427Z
+SEQUENCE:1798823067
 DTSTART:20270110T133000Z
 DTEND:20270110T141500Z
 SUMMARY:Hotel checkout & bag storage
-DESCRIPTION:Leave bags at hotel. A/C from Hoyt–Schermerhorn to High St\, 
- then walk (20–30 min).
+DESCRIPTION:Leave bags at the hotel\, then walk to Callie’s apartment.
 LOCATION:EVEN Hotel Brooklyn by IHG\, 46 Nevins Street\, Brooklyn\, NY 1121
  7
 END:VEVENT
 BEGIN:VEVENT
-UID:sun-dumbo-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
+UID:sun-pancakes-nyc-birthday-2027@trip.example
+DTSTAMP:20270101T170427Z
+LAST-MODIFIED:20270101T170427Z
+SEQUENCE:1798823067
 DTSTART:20270110T141500Z
-DTEND:20270110T151000Z
-SUMMARY:Breakfast in DUMBO
-DESCRIPTION:Breakfast spot TBD. Be at the ferry landing by 10:10 AM.
+DTEND:20270110T153000Z
+SUMMARY:Pancakes at Callie’s apartment
+DESCRIPTION:Breakfast together before heading to DUMBO.
+LOCATION:567 Fulton Street\, Brooklyn\, NY
+END:VEVENT
+BEGIN:VEVENT
+UID:sun-dumbo-nyc-birthday-2027@trip.example
+DTSTAMP:20270101T170427Z
+LAST-MODIFIED:20270101T170427Z
+SEQUENCE:1798823067
+DTSTART:20270110T160000Z
+DTEND:20270110T170000Z
+SUMMARY:Explore DUMBO
+DESCRIPTION:Walk along the waterfront and explore the neighborhood before l
+ unch.
 LOCATION:DUMBO\, Brooklyn\, NY
 END:VEVENT
 BEGIN:VEVENT
-UID:sun-ferry-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
-DTSTART:20270110T152400Z
-DTEND:20270110T154600Z
-SUMMARY:Ferry to Williamsburg
-DESCRIPTION:East River ferry toward East 34th Street\; get off at North Wil
- liamsburg at 10:46 AM. Confirm schedule before travel.
-LOCATION:DUMBO/Fulton Ferry landing\, Old Fulton Street and Furman Street\,
-  Brooklyn\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:sun-williamsburg-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
-DTSTART:20270110T154600Z
-DTEND:20270110T170000Z
-SUMMARY:Explore Williamsburg
-DESCRIPTION:Explore Bedford Avenue and the waterfront.
-LOCATION:Williamsburg\, Brooklyn\, NY
-END:VEVENT
-BEGIN:VEVENT
 UID:sun-morning-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
+DTSTAMP:20270101T170427Z
+LAST-MODIFIED:20270101T170427Z
+SEQUENCE:1798823067
 DTSTART:20270110T170000Z
-DTEND:20270110T180000Z
-SUMMARY:Lunch at L’Industrie
-DESCRIPTION:Opens at noon\; allow time for the line.
-LOCATION:L’Industrie Pizzeria\, 254 South 2nd Street\, Brooklyn\, NY 1121
- 1
+DTEND:20270110T181500Z
+SUMMARY:Lunch at abc kitchens
+DESCRIPTION:Reservation target. At Empire Stores\, entrance at Water Street
+  and Old Dock Street.
+LOCATION:abc kitchens\, 55 Water Street\, Brooklyn\, NY 11201
 END:VEVENT
 BEGIN:VEVENT
 UID:sun-bags-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
-DTSTART:20270110T180000Z
+DTSTAMP:20270101T170427Z
+LAST-MODIFIED:20270101T170427Z
+SEQUENCE:1798823067
+DTSTART:20270110T181500Z
 DTEND:20270110T190000Z
 SUMMARY:Return to hotel for luggage
-DESCRIPTION:Walk to Metropolitan Av\; G to Hoyt–Schermerhorn (35–50 min
- ).
+DESCRIPTION:A/C from High St to Hoyt–Schermerhorn or a short car ride. Co
+ llect luggage before leaving for LGA.
 LOCATION:EVEN Hotel Brooklyn by IHG\, 46 Nevins Street\, Brooklyn\, NY 1121
  7
 END:VEVENT
