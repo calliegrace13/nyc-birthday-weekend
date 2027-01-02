@@ -168,17 +168,6 @@ DESCRIPTION:Balcony Right\, Rows B and C. Show runs 80 min.
 LOCATION:Lyceum Theatre\, 149 W 45th St\, New York\, NY 10036
 END:VEVENT
 BEGIN:VEVENT
-UID:sat-post-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
-DTSTART:20270110T030000Z
-DTEND:20270110T040000Z
-SUMMARY:Optional post-show drinks
-DESCRIPTION:Subway back to Brooklyn: 2/3 or R\, depending on service.
-LOCATION:Midtown Manhattan\, New York\, NY
-END:VEVENT
-BEGIN:VEVENT
 UID:sun-workout-nyc-birthday-2027@trip.example
 DTSTAMP:20270101T180000Z
 LAST-MODIFIED:20270101T180000Z
