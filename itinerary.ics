@@ -19,38 +19,37 @@ LOCATION:New York City\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:fri-arrival-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
+DTSTAMP:20270102T123848Z
+LAST-MODIFIED:20270102T123848Z
+SEQUENCE:1798893528
 DTSTART:20270108T154000Z
 DTEND:20270108T161000Z
 SUMMARY:Arrive at JFK
-DESCRIPTION:AirTrain to Howard Beach\, then A to Hoyt–Schermerhorn\; walk
-  to the apartment. Allow 60–90 min after baggage claim. Alternative: Air
- Train + LIRR via Jamaica to Atlantic Terminal.
+DESCRIPTION:Allow 60–90 min after baggage claim. Use family chat for apar
+ tment directions. AirTrain + subway or LIRR via Jamaica are options.
 LOCATION:JFK Airport\, Queens\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:fri-hotel-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
+DTSTAMP:20270102T123848Z
+LAST-MODIFIED:20270102T123848Z
+SEQUENCE:1798893528
 DTSTART:20270108T171500Z
 DTEND:20270108T172500Z
 SUMMARY:Drop luggage at Callie’s apartment
-DESCRIPTION:Drop bags\; A/C to West 4 St (30–40 min). Hotel check-in sepa
- rately\; rooms under Susan Valenti and Maggie Valenti.
-LOCATION:567 Fulton Street\, Brooklyn\, NY
+DESCRIPTION:Drop bags\; see family chat for apartment directions and hotel 
+ check-in details. Allow 30–40 min to West 4 St.
+LOCATION:Callie’s apartment (details in family chat)
 END:VEVENT
 BEGIN:VEVENT
 UID:fri-lunch-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
-DTSTART:20270108T180000Z
+DTSTAMP:20270102T123848Z
+LAST-MODIFIED:20270102T123848Z
+SEQUENCE:1798893528
+DTSTART:20270108T181500Z
 DTEND:20270108T193000Z
 SUMMARY:Lunch at I Sodi
-DESCRIPTION:Reservation target\; dependent on flight arrival.
+DESCRIPTION:Confirmed reservation for 5.
 LOCATION:I Sodi\, 314 Bleecker Street\, New York\, NY 10014
 END:VEVENT
 BEGIN:VEVENT
@@ -66,26 +65,26 @@ LOCATION:West Village\, New York\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:fri-pizza-nyc-birthday-2027@trip.example
-DTSTAMP:20270101T170000Z
-LAST-MODIFIED:20270101T170000Z
-SEQUENCE:1798822800
+DTSTAMP:20270102T123848Z
+LAST-MODIFIED:20270102T123848Z
+SEQUENCE:1798893528
 DTSTART:20270108T230000Z
 DTEND:20270109T003000Z
 SUMMARY:L’Industrie pizza at Callie’s apartment
-DESCRIPTION:Takeout pizza for dinner at Callie’s. Head back to Brooklyn f
- rom the West Village.
-LOCATION:567 Fulton Street\, Brooklyn\, NY
+DESCRIPTION:Takeout pizza at Callie’s\; apartment directions in family ch
+ at. Head back to Brooklyn from the West Village.
+LOCATION:Callie’s apartment (details in family chat)
 END:VEVENT
 BEGIN:VEVENT
 UID:fri-joyface-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
+DTSTAMP:20270102T123848Z
+LAST-MODIFIED:20270102T123848Z
+SEQUENCE:1798893528
 DTSTART:20270109T020000Z
 DTEND:20270109T040000Z
 SUMMARY:Joyface
-DESCRIPTION:Walk to Jay St–MetroTech\; F to 2 Av\, then walk (40–50 min
- ). Subway back to hotel afterward.
+DESCRIPTION:Take the F to 2 Av\, then walk (40–50 min from Brooklyn). Sub
+ way back to hotel afterward.
 LOCATION:Joyface\, 104 Avenue C (Loisaida Avenue)\, New York\, NY 10009
 END:VEVENT
 BEGIN:VEVENT
@@ -136,13 +135,13 @@ LOCATION:
 END:VEVENT
 BEGIN:VEVENT
 UID:sat-coq-nyc-birthday-2027@trip.example
-DTSTAMP:20261210T031013Z
-LAST-MODIFIED:20261210T031013Z
-SEQUENCE:1796872213
-DTSTART:20270109T220000Z
-DTEND:20270109T234000Z
+DTSTAMP:20270102T123848Z
+LAST-MODIFIED:20270102T123848Z
+SEQUENCE:1798893528
+DTSTART:20270109T223000Z
+DTEND:20270110T001000Z
 SUMMARY:Birthday dinner at COQODAQ
-DESCRIPTION:Reservation target. Meet by 4:50 PM.
+DESCRIPTION:Confirmed reservation for 6. Meet by 5:20 PM.
 LOCATION:COQODAQ\, 12 East 22nd Street\, New York\, NY 10010
 END:VEVENT
 BEGIN:VEVENT
@@ -195,17 +194,17 @@ LOCATION:EVEN Hotel Brooklyn by IHG\, 46 Nevins Street\, Brooklyn\, NY 1121
 END:VEVENT
 BEGIN:VEVENT
 UID:sun-pancakes-nyc-birthday-2027@trip.example
-DTSTAMP:20270101T180000Z
-LAST-MODIFIED:20270101T180000Z
-SEQUENCE:1798826400
+DTSTAMP:20270102T123848Z
+LAST-MODIFIED:20270102T123848Z
+SEQUENCE:1798893528
 DTSTART:20270110T141500Z
 DTEND:20270110T153000Z
 SUMMARY:Breakfast: pancakes or croissants
-DESCRIPTION:Choose pancakes at Callie’s apartment or croissants at L’Ap
- partement 4F in Brooklyn Heights (opens at 8 AM). Meet up for DUMBO at 11 
- AM.
-LOCATION:567 Fulton Street\, Brooklyn\, NY or L’Appartement 4F\, 115 Mont
- ague Street\, Brooklyn\, NY 11201
+DESCRIPTION:Choose pancakes at Callie’s apartment (directions in family c
+ hat) or croissants at L’Appartement 4F in Brooklyn Heights (opens at 8 A
+ M). Meet up for DUMBO at 11 AM.
+LOCATION:Callie’s apartment (details in family chat) or L’Appartement 4
+ F\, 115 Montague Street\, Brooklyn\, NY 11201
 END:VEVENT
 BEGIN:VEVENT
 UID:sun-dumbo-nyc-birthday-2027@trip.example
@@ -221,14 +220,14 @@ LOCATION:DUMBO\, Brooklyn\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:sun-morning-nyc-birthday-2027@trip.example
-DTSTAMP:20270101T170427Z
-LAST-MODIFIED:20270101T170427Z
-SEQUENCE:1798823067
+DTSTAMP:20270102T123848Z
+LAST-MODIFIED:20270102T123848Z
+SEQUENCE:1798893528
 DTSTART:20270110T170000Z
 DTEND:20270110T181500Z
 SUMMARY:Lunch at abc kitchens
-DESCRIPTION:Reservation target. At Empire Stores\, entrance at Water Street
-  and Old Dock Street.
+DESCRIPTION:Confirmed reservation for 7. At Empire Stores\, entrance at Wat
+ er Street and Old Dock Street.
 LOCATION:abc kitchens\, 55 Water Street\, Brooklyn\, NY 11201
 END:VEVENT
 BEGIN:VEVENT
